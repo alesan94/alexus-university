@@ -1,0 +1,254 @@
+{
+ "sex": "f",
+ "morphs": [
+  "delgado",
+  "grueso",
+  "flaco",
+  "fuerte",
+  "mayor",
+  "cara_estrecha",
+  "cara_ancha",
+  "cara_redonda",
+  "cara_cuadrada",
+  "cara_ovalada",
+  "mandibula_estrecha",
+  "mandibula_ancha",
+  "barbilla_menos",
+  "barbilla_mas",
+  "nariz_estrecha",
+  "nariz_ancha",
+  "nariz_corta",
+  "nariz_larga",
+  "nariz_recta",
+  "nariz_aguilena",
+  "ojos_pequenos",
+  "ojos_grandes",
+  "labios_finos",
+  "labios_gruesos",
+  "boca_estrecha",
+  "boca_ancha",
+  "pomulos_menos",
+  "pomulos_mas",
+  "orejas_pequenas",
+  "orejas_grandes",
+  "pecho_menos",
+  "pecho_mas"
+ ],
+ "assets": [
+  {
+   "id": "ponytail01",
+   "kind": "hair",
+   "file": "piezas/ponytail01.glb"
+  },
+  {
+   "id": "bob01",
+   "kind": "hair",
+   "file": "piezas/bob01.glb"
+  },
+  {
+   "id": "bob02",
+   "kind": "hair",
+   "file": "piezas/bob02.glb"
+  },
+  {
+   "id": "long01",
+   "kind": "hair",
+   "file": "piezas/long01.glb"
+  },
+  {
+   "id": "o4saken_long01",
+   "kind": "hair",
+   "file": "piezas/o4saken_long01.glb"
+  },
+  {
+   "id": "braid01",
+   "kind": "hair",
+   "file": "piezas/braid01.glb"
+  },
+  {
+   "id": "toigo_blunt_bob",
+   "kind": "hair",
+   "file": "piezas/toigo_blunt_bob.glb"
+  },
+  {
+   "id": "toigo_curled_under_bob",
+   "kind": "hair",
+   "file": "piezas/toigo_curled_under_bob.glb"
+  },
+  {
+   "id": "rehmanpolanski_hair_bun_brown",
+   "kind": "hair",
+   "file": "piezas/rehmanpolanski_hair_bun_brown.glb"
+  },
+  {
+   "id": "cortu_straight_bangs",
+   "kind": "hair",
+   "file": "piezas/cortu_straight_bangs.glb"
+  },
+  {
+   "id": "afro01",
+   "kind": "hair",
+   "file": "piezas/afro01.glb"
+  },
+  {
+   "id": "short02",
+   "kind": "hair",
+   "file": "piezas/short02.glb"
+  },
+  {
+   "id": "elvs_french_braid_variation",
+   "kind": "hair",
+   "file": "piezas/elvs_french_braid_variation.glb"
+  },
+  {
+   "id": "female_casualsuit01",
+   "kind": "outfit",
+   "file": "piezas/female_casualsuit01.glb",
+   "bit": 0
+  },
+  {
+   "id": "female_casualsuit02",
+   "kind": "outfit",
+   "file": "piezas/female_casualsuit02.glb",
+   "bit": 1
+  },
+  {
+   "id": "female_elegantsuit01",
+   "kind": "outfit",
+   "file": "piezas/female_elegantsuit01.glb",
+   "bit": 2
+  },
+  {
+   "id": "toigo_female_suit",
+   "kind": "outfit",
+   "file": "piezas/toigo_female_suit.glb",
+   "bit": 3
+  },
+  {
+   "id": "toigo_female_suit_2",
+   "kind": "outfit",
+   "file": "piezas/toigo_female_suit_2.glb",
+   "bit": 4
+  },
+  {
+   "id": "toigo_female_double-breasted_suit",
+   "kind": "outfit",
+   "file": "piezas/toigo_female_double-breasted_suit.glb",
+   "bit": 5
+  },
+  {
+   "id": "shoes05",
+   "kind": "shoes",
+   "file": "piezas/shoes05.glb",
+   "bit": 6
+  },
+  {
+   "id": "shoes06",
+   "kind": "shoes",
+   "file": "piezas/shoes06.glb",
+   "bit": 7
+  },
+  {
+   "id": "toigo_flats",
+   "kind": "shoes",
+   "file": "piezas/toigo_flats.glb"
+  },
+  {
+   "id": "toigo_ankle_boots_female",
+   "kind": "shoes",
+   "file": "piezas/toigo_ankle_boots_female.glb",
+   "bit": 8
+  },
+  {
+   "id": "toigo_ballet_flats",
+   "kind": "shoes",
+   "file": "piezas/toigo_ballet_flats.glb",
+   "bit": 9
+  },
+  {
+   "id": "toigo_mj_cloth_shoes",
+   "kind": "shoes",
+   "file": "piezas/toigo_mj_cloth_shoes.glb",
+   "bit": 10
+  },
+  {
+   "id": "shoes04",
+   "kind": "shoes",
+   "file": "piezas/shoes04.glb",
+   "bit": 11
+  },
+  {
+   "id": "eyebrow001",
+   "kind": "brows",
+   "file": "piezas/eyebrow001.glb"
+  },
+  {
+   "id": "eyebrow003",
+   "kind": "brows",
+   "file": "piezas/eyebrow003.glb"
+  },
+  {
+   "id": "eyebrow006",
+   "kind": "brows",
+   "file": "piezas/eyebrow006.glb"
+  },
+  {
+   "id": "eyebrow009",
+   "kind": "brows",
+   "file": "piezas/eyebrow009.glb"
+  },
+  {
+   "id": "eyebrow010",
+   "kind": "brows",
+   "file": "piezas/eyebrow010.glb"
+  },
+  {
+   "id": "eyebrow012",
+   "kind": "brows",
+   "file": "piezas/eyebrow012.glb"
+  },
+  {
+   "id": "spamrakuen_sagerfrogs_glasses_01",
+   "kind": "glasses",
+   "file": "piezas/spamrakuen_sagerfrogs_glasses_01.glb"
+  },
+  {
+   "id": "spamrakuen_sagerfrogs_glasses_03",
+   "kind": "glasses",
+   "file": "piezas/spamrakuen_sagerfrogs_glasses_03.glb"
+  },
+  {
+   "id": "kwnet_at_optical_glasses",
+   "kind": "glasses",
+   "file": "piezas/kwnet_at_optical_glasses.glb"
+  },
+  {
+   "id": "toigo_round_glasses_leopard",
+   "kind": "glasses",
+   "file": "piezas/toigo_round_glasses_leopard.glb"
+  },
+  {
+   "id": "frankyaye_glasses_library_male",
+   "kind": "glasses",
+   "file": "piezas/frankyaye_glasses_library_male.glb"
+  },
+  {
+   "id": "jujube_newsboy_cap",
+   "kind": "hat",
+   "file": "piezas/jujube_newsboy_cap.glb"
+  },
+  {
+   "id": "fedora01",
+   "kind": "hat",
+   "file": "piezas/fedora01.glb"
+  }
+ ],
+ "bits": {},
+ "expr": [
+  "parpadeo",
+  "boca_abierta",
+  "sonrisa"
+ ],
+ "helpers_removed": 5778,
+ "height": 1.6078
+}

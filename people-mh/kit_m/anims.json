@@ -1,0 +1,112 @@
+{
+ "walk_neutral_01": {
+  "frames": 37,
+  "fps": 30,
+  "speed": 1.105
+ },
+ "walk_slow_01": {
+  "frames": 45,
+  "fps": 30,
+  "speed": 0.896
+ },
+ "walk_stroll_01": {
+  "frames": 48,
+  "fps": 30,
+  "speed": 0.756
+ },
+ "walk_fast_01": {
+  "frames": 33,
+  "fps": 30,
+  "speed": 1.633
+ },
+ "run_neutral_01": {
+  "frames": 23,
+  "fps": 30,
+  "speed": 3.138
+ },
+ "run_slow_01": {
+  "frames": 24,
+  "fps": 30,
+  "speed": 2.63
+ },
+ "idle_neutral_01": {
+  "frames": 351,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "idle_neutral_02": {
+  "frames": 466,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "idle_neutral_03": {
+  "frames": 1001,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "idle_look_around_01": {
+  "frames": 140,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "idle_look_around_02": {
+  "frames": 136,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "idle_breathe_01": {
+  "frames": 83,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "gestic_talk_neutral_01": {
+  "frames": 1068,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "gestic_talk_neutral_02": {
+  "frames": 1333,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "gestic_talk_relaxed_01": {
+  "frames": 971,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "cell_phone_textmessage": {
+  "frames": 1035,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "cell_phone_talk_01": {
+  "frames": 958,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "wave_01": {
+  "frames": 86,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "sit_chair_idle_neutral_01": {
+  "frames": 1084,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "sit_chair_idle_look_around": {
+  "frames": 261,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "turn_left_90": {
+  "frames": 71,
+  "fps": 30,
+  "speed": 0.0
+ },
+ "turn_right_90": {
+  "frames": 66,
+  "fps": 30,
+  "speed": 0.0
+ }
+}
