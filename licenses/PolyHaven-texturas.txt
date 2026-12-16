@@ -1,0 +1,11 @@
+Texturas de muros y paseos del campus (src/assets/exterior/texturas/)
+=====================================================================
+
+Texturas de Poly Haven (https://polyhaven.com), publicadas con licencia CC0 1.0 (dominio público: se pueden usar, modificar
+y redistribuir sin atribución obligatoria; https://creativecommons.org/publicdomain/zero/1.0/). Aquí se usan reducidas a
+1024 px, con la oclusión incorporada al color y en formato WebP.
+
+  muro-volcanico.webp, muro-volcanico-normal.webp ... rock_wall_13 (autor: Amal Kumar)
+  paseo-losas.webp, paseo-losas-normal.webp ......... large_grey_tiles (autor: Rob Tuytel)
+
+Gracias a Poly Haven y a sus autores.

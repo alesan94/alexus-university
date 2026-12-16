@@ -1,0 +1,20 @@
+Plantas del campus (src/assets/exterior/plantas/)
+=================================================
+
+Modelos de Poly Haven (https://polyhaven.com), publicados con licencia CC0 1.0 (dominio público: se pueden usar, modificar
+y redistribuir sin atribución obligatoria; https://creativecommons.org/publicdomain/zero/1.0/). Aquí se usan versiones
+convertidas para la web con los guiones de herramientas/blender/ph_*.py: malla reducida, tarjetas horneadas, dos niveles
+de detalle, texturas WebP y compresión meshopt.
+
+  jacaranda.glb, jacaranda_flor.glb .............. jacaranda_tree
+  acebuche.glb ................................... island_tree_02
+  arbusto_searsia_a.glb, arbusto_searsia_b.glb ... searsia_burchellii
+  arbusto_didelta_a.glb, arbusto_didelta_b.glb ... didelta_spinosa
+  arbusto_helecho_a.glb, arbusto_helecho_b.glb ... fern_02
+  flor_gazania_a.glb, flor_gazania_b.glb ......... flower_gazania
+  flor_ursinia_a.glb ............................. flower_ursinia
+  flor_vinca_a.glb, flor_vinca_b.glb ............. periwinkle_plant
+  flor_celidonia_a.glb ........................... celandine_01
+  flor_leipoldtia_a.glb .......................... leipoldtia_schultzei
+
+Gracias a Poly Haven y a sus autores.

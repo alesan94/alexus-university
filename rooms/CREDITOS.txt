@@ -1,2 +1,3 @@
 Texturas y muebles: Poly Haven (polyhaven.com), licencia CC0.
 Personas: modelo Xbot y animaciones, del repositorio de three.js (three.js es MIT; el modelo y las animaciones proceden de Mixamo).
+Interiores (16/12/2026): arquitectura, luz calculada y vistas hechas para este campus. Muebles aligerados de Poly Haven (CC0): arañas Chandelier_01/02/03, lámparas industriales, bustos y figuras, relojes, sillones, estantería metálica, jarrón y plantas pachira y calathea. Maderas, mármoles, suelos y telas también de Poly Haven (CC0) o generados para el campus.
